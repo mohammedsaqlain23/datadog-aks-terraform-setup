@@ -32,7 +32,7 @@ provider "helm" {
 }
 
 ############################################
-# NAMESPACE
+# DATADOG NAMESPACE
 ############################################
 
 resource "kubernetes_namespace" "datadog" {
@@ -42,7 +42,7 @@ resource "kubernetes_namespace" "datadog" {
 }
 
 ############################################
-# DATADOG API KEY SECRET
+# DATADOG API KEY AS KUBERNETES SECRET
 ############################################
 
 resource "kubernetes_secret" "datadog" {
@@ -59,7 +59,7 @@ resource "kubernetes_secret" "datadog" {
 }
 
 ############################################
-# INSTALL DATADOG AGENT
+# INSTALL DATADOG AGENT (HELM)
 ############################################
 
 resource "helm_release" "datadog" {

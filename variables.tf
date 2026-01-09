@@ -1,33 +1,17 @@
-############################################
-# AKS CLUSTER NAME
-############################################
-
 variable "aks_cluster_name" {
-  description = "Name of the AKS cluster"
   type        = string
+  description = "AKS cluster name"
 }
-
-############################################
-# AKS RESOURCE GROUP
-############################################
 
 variable "aks_resource_group" {
-  description = "Resource group of the AKS cluster"
   type        = string
+  description = "AKS resource group name"
 }
-
-############################################
-# ENVIRONMENT TAG
-############################################
 
 variable "env" {
-  description = "Environment name (dev / stage / prod)"
   type        = string
+  description = "Environment (dev/stage/prod)"
 }
-
-############################################
-# DATADOG API KEY
-############################################
 
 variable "datadog_api_key" {
   description = "Datadog API key"
