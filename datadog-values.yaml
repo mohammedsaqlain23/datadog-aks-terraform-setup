@@ -36,4 +36,3 @@ admissionController:
 
 clusterAgent:
   enabled: true
-
