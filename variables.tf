@@ -1,21 +1,4 @@
-variable "aks_cluster_name" {
-  type        = string
-  description = "AKS cluster name"
-}
-
-variable "aks_resource_group" {
-  type        = string
-  description = "AKS resource group name"
-}
-
-variable "env" {
-  type        = string
-  description = "Environment (dev/stage/prod)"
-}
-
-variable "datadog_api_key" {
-  description = "Datadog API key"
-  type        = string
-  sensitive   = true
-}
-
+aks_cluster_name     = "aks1"
+aks_resource_group   = "saqlain"
+env                  = "dev"
+datadog_api_key      = "4c7890c7a1f821ef09006bdecc0ce580"
