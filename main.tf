@@ -83,4 +83,3 @@ resource "helm_release" "datadog" {
     kubernetes_secret.datadog
   ]
 }
-
